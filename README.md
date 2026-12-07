@@ -33,12 +33,12 @@ Step-by-step visualizer comparing brute-force O(n²) against divide-and-conquer 
 - **Internship Trainee — Novitech R&D** (Mar 2025 – Apr 2025). Data analytics training with Python and Excel
 
 ## 🛠️ Tech Stack
-**Languages:** Python, Java, C, C++, JavaScript, SQL
-**ML/AI:** TensorFlow, Scikit-Learn, EfficientNet, Grad-CAM, NLP
-**Backend:** FastAPI, Flask, Node/Express, REST APIs
-**Frontend:** React, Next.js, Streamlit
-**Data:** Pandas, NumPy, Matplotlib, MySQL, SQLite
-**Tools:** Git, GitHub, Docker, Vercel, Render
+- **Languages:** Python, Java, C, C++, JavaScript, SQL
+- **ML/AI:** TensorFlow, Scikit-Learn, EfficientNet, Grad-CAM, NLP
+- **Backend:** FastAPI, Flask, Node/Express, REST APIs
+- **Frontend:** React, Next.js, Streamlit
+- **Data:** Pandas, NumPy, Matplotlib, MySQL, SQLite
+- **Tools:** Git, GitHub, Docker, Vercel, Render
 
 ## 🎓 Education & Certifications
 B.Tech Computer Science Engineering, SRM Institute of Science and Technology. CGPA 9.52 / 10, 2024 – 2028

@@ -6,7 +6,7 @@ I build and ship ML and full-stack systems end-to-end: data preprocessing, model
 
 ## 🚀 Featured Projects
 
-**[retinal-screening](https://github.com/Praneet9310/retinal-screening)**
+**[retinal-screening](https://github.com/Praneet9310/retinal-screening)** · [Live demo](YOUR-VERCEL-LINK)
 AI-powered retinal disease screening web app with explainable predictions.
 - Fine-tuned EfficientNetB0 to classify 4 retinal conditions (Normal, Diabetic Retinopathy, Glaucoma, Cataract), using Grad-CAM heatmaps to explain each prediction
 - Evaluated on 841 validation images using a confusion matrix

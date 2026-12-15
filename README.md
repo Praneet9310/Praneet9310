@@ -17,15 +17,16 @@ Self-hosted LLM gateway routing Groq, Gemini and DeepSeek behind a single API, b
 - Designed an environment-based database reseed to fix data loss on ephemeral free-tier hosting
 - Node/Express backend, React frontend, SQLite storage, Dockerized deployment
 
+**[online-payment-fraud-detection](https://github.com/Praneet9310/online-payment-fraud-detection)**
+Online payment fraud detection using a stacked ML ensemble, with explainable predictions shown in a React dashboard.
+
 **[feastflow](https://github.com/Praneet9310/feastflow)**
 Full-stack food ordering platform with JWT authentication, relational schema design, and real-time cart sync.
 - React + FastAPI + SQLite; frontend on Vercel, backend on Render with CORS configuration and environment-based secrets management
 
-**[sentiment-analysis-project](https://github.com/Praneet9310/sentiment-analysis-project)**
-TF-IDF + Logistic Regression pipeline classifying 22,000+ movie reviews with 88.8% accuracy, evaluated with precision, recall, F1, and confusion matrix.
-
-**[closest-pair-visualizer](https://github.com/Praneet9310/closest-pair-visualizer)**
-Step-by-step visualizer comparing brute-force O(n²) against divide-and-conquer O(n log n) closest-pair algorithms, with runtime benchmarks in Matplotlib. Built with Streamlit, deployed on Hugging Face Spaces.
+**More projects**
+- **[sentiment-analysis-project](https://github.com/Praneet9310/sentiment-analysis-project)**: TF-IDF + Logistic Regression classifier on 22,000+ movie reviews, 88.8% accuracy
+- **[closest-pair-visualizer](https://github.com/Praneet9310/closest-pair-visualizer)**: brute-force O(n²) vs divide-and-conquer O(n log n) visualizer with runtime benchmarks, deployed on Hugging Face Spaces
 
 ## 💼 Experience
 - **Software Intern — Brioworkx IT Services** (Jun 2026 – Jul 2026). Tested a LangGraph/Temporal-based WhatsApp AI school assistant and reported bugs with fixes, including a data-loss bug; built the FreeLLMAPI gateway

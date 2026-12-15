@@ -18,7 +18,9 @@ Self-hosted LLM gateway routing Groq, Gemini and DeepSeek behind a single API, b
 - Node/Express backend, React frontend, SQLite storage, Dockerized deployment
 
 **[online-payment-fraud-detection](https://github.com/Praneet9310/online-payment-fraud-detection)**
-Online payment fraud detection using a stacked ML ensemble, with explainable predictions shown in a React dashboard.
+Fraud detection on a highly imbalanced dataset, comparing Random Forest, XGBoost, LightGBM and CatBoost against a stacked ensemble, with explainable predictions in a React dashboard.
+- On a stratified 10,000-transaction hold-out (13 fraud cases), the stacked ensemble caught 12 of 13 frauds with the best F1 (0.57) at the default threshold; XGBoost had the highest PR-AUC (0.894)
+- Evaluated with precision, recall, F1, ROC-AUC and PR-AUC instead of accuracy, since fraud is about 0.13% of transactions
 
 **[feastflow](https://github.com/Praneet9310/feastflow)**
 Full-stack food ordering platform with JWT authentication, relational schema design, and real-time cart sync.

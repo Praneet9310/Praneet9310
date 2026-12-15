@@ -6,23 +6,23 @@ I build and ship ML and full-stack systems end-to-end: data preprocessing, model
 
 ## 🚀 Featured Projects
 
-**[retinal-screening](https://github.com/Praneet9310/retinal-screening)** · [Live demo](https://retinal-screening.vercel.app/)
+**[retinal-screening](https://github.com/Praneet9310/retinal-screening)** · [Live demo](https://retinal-screening.vercel.app/)<br>
 AI-powered retinal disease screening web app with explainable predictions.
 - Fine-tuned EfficientNetB0 to classify 4 retinal conditions (Normal, Diabetic Retinopathy, Glaucoma, Cataract), using Grad-CAM heatmaps to explain each prediction
 - Evaluated on 841 validation images using a confusion matrix
 - FastAPI backend on Render, Next.js frontend on Vercel, with image upload support
 
-**[freellmapi](https://github.com/Praneet9310/freellmapi)**
+**[freellmapi](https://github.com/Praneet9310/freellmapi)**<br>
 Self-hosted LLM gateway routing Groq, Gemini and DeepSeek behind a single API, built so employees could use OpenCode and Cline instead of paying for a Claude Code subscription.
 - Designed an environment-based database reseed to fix data loss on ephemeral free-tier hosting
 - Node/Express backend, React frontend, SQLite storage, Dockerized deployment
 
-**[online-payment-fraud-detection](https://github.com/Praneet9310/online-payment-fraud-detection)**
+**[online-payment-fraud-detection](https://github.com/Praneet9310/online-payment-fraud-detection)**<br>
 Fraud detection on a highly imbalanced dataset, comparing Random Forest, XGBoost, LightGBM and CatBoost against a stacked ensemble, with explainable predictions in a React dashboard.
 - On a stratified 10,000-transaction hold-out (13 fraud cases), the stacked ensemble caught 12 of 13 frauds with the best F1 (0.57) at the default threshold; XGBoost had the highest PR-AUC (0.894)
 - Evaluated with precision, recall, F1, ROC-AUC and PR-AUC instead of accuracy, since fraud is about 0.13% of transactions
 
-**[feastflow](https://github.com/Praneet9310/feastflow)**
+**[feastflow](https://github.com/Praneet9310/feastflow)**<br>
 Full-stack food ordering platform with JWT authentication, relational schema design, and real-time cart sync.
 - React + FastAPI + SQLite; frontend on Vercel, backend on Render with CORS configuration and environment-based secrets management
 
@@ -37,7 +37,7 @@ Full-stack food ordering platform with JWT authentication, relational schema des
 
 ## 🛠️ Tech Stack
 - **Languages:** Python, Java, C, C++, JavaScript, SQL
-- **ML/AI:** TensorFlow, Scikit-Learn, EfficientNet, Grad-CAM, NLP
+- **ML/AI:** TensorFlow, Scikit-Learn, XGBoost, LightGBM, CatBoost, EfficientNet, Grad-CAM, NLP
 - **Backend:** FastAPI, Flask, Node/Express, REST APIs
 - **Frontend:** React, Next.js, Streamlit
 - **Data:** Pandas, NumPy, Matplotlib, MySQL, SQLite
